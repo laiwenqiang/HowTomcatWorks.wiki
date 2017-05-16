@@ -7,7 +7,7 @@
 
 # **HTTP协议**
 （基本上是书上的概念搬过来。）
-##**HTTP Request**
+## **HTTP Request**
 一个HTTP请求，包含三部分：
 1. Method--URI--Protocol/version
 2. Request headers
