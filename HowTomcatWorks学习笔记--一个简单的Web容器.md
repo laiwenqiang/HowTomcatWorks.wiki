@@ -20,17 +20,22 @@ Connection: Keep-Alive
 Host: localhost
 User-Agent: Mozilla/4.0 (compatible; MSIE 4.01; Windows 98) Content-Length: 33
 Content-Type: application/x-www-form-urlencoded Accept-Encoding: gzip, deflate
+
 lastName=Franks&firstName=Michael
 ```
 
 请求方法包括：GET、POST、HEAD、OPTIONS、PUT、DELETE 和 TRACE。
-URI 指明了请求资源的地址，通常是从网站更目录开始计算的一个相对路径，因此它总是以斜线“ /”
-开头的。URL 实际上是 URI 的一种类型。
-请求头(header)中包含了一些关于客户端环境和请求实体(entity)的有用的信息。例如，客户端浏览器所使用的语言，请求实体信息的长度等。每个请求头使用 CRLF(回车换行符，“\r\n”)分隔。注意请求
+URI 指明了请求资源的地址，通常是从网站更目录开始计算的一个相对路径，因此它总是以斜线“ /”开头的。
+URL 实际上是 URI 的一种类型。
+
+请求头(header)中包含了一些关于客户端环境和请求实体(entity)的有用的信息。
+例如，客户端浏览器所使用的语言，请求实体信息的长度等。
+每个请求头使用 CRLF(回车换行符，“\r\n”)分隔。注意请求
 头的格式:
 请求头名+英文空格+请求头值
-请求头和请求实体之间有一个空白行(CRLF)。这是 HTTP 协议规定的格式。HTTP 服务器，以此确定请
-求实体是从哪里开始的。上面的例子中，请求实体是:
+请求头和请求实体之间有一个空白行(CRLF)。
+这是 HTTP 协议规定的格式。HTTP 服务器，以此确定请求实体是从哪里开始的。
+上面的例子中，请求实体是:
 lastName=Franks&firstName=Michael
 
 ## **HTTP Response**
