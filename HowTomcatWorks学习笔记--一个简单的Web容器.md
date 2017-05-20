@@ -259,7 +259,7 @@ public class Request {
 
 }
 ```
-## **封装相应**
+## **封装相应** ##
 这个返回Response的类，主要功能在sendStaticResource方法里。原理就是拼接HTTP Response相应。如果存在该文件，则读取文件内容，然后往OutputStream里面放；不存在的话，就返回一个404。
 <font color=blue>***由于源码出现了一个小错误，没有拼接相应行和相应头，只有相应体，导致浏览器请求出错。现在已修正。***</font>
 ```java
